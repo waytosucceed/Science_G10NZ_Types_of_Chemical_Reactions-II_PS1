@@ -1,0 +1,90 @@
+{
+  "heading": "Types of Chemical Reactions (Part: 2)",
+  "topics": [
+    {
+      "heading": "Types of Chemical Reactions (Part: 2)",
+      "questions": [
+{
+  "questionNo": 1,
+  "section": "short",
+  "marks": 3,
+  "question": ["For each of the following chemical reactions, identify:<ul><li>The substance that is oxidised.</li><li>The substance that is reduced.</li></ul>Sodium + Oxygen → Sodium oxide<br>4Na + O<sub>2</sub> → 2Na<sub>2</sub>O<br><br>Copper oxide + Hydrogen → Copper + Water<br>CuO + H<sub>2</sub> → Cu + H<sub>2</sub>O"],
+  "text_area": "",
+  "answer": ["<b>4Na + O<sub>2</sub> → 2Na<sub>2</sub>O</b><br>Substance oxidised: <b>Sodium (Na)</b>, because it gains oxygen to form sodium oxide.<br>Substance reduced: <b>Oxygen (O<sub>2</sub>)</b>, because it combines with sodium and loses oxygen.<br><br><b>CuO + H<sub>2</sub> → Cu + H<sub>2</sub>O</b><br>Substance oxidised: <b>Hydrogen (H<sub>2</sub>)</b>, because it gains oxygen to form water.<br>Substance reduced: <b>Copper oxide (CuO)</b>, because it loses oxygen to form copper (Cu)."]
+},
+{
+  "questionNo": 2,
+  "section": "short",
+  "marks": 3,
+  "question": ["Explain the difference between an exothermic reaction and an endothermic reaction in terms of energy transfer between the reaction and its surroundings. <br>Give one suitable example of each type of reaction to support your answer."],
+  "text_area": "",
+  "answer": ["<b>Exothermic Reaction:</b><br>An exothermic reaction releases energy, usually in the form of heat, from the reaction into the surroundings. As a result, the temperature of the surroundings increases.<br><b>Example:</b> 2Mg + O<sub>2</sub> → 2MgO<br><br><b>Endothermic Reaction:</b><br>An endothermic reaction absorbs energy, usually in the form of heat, from the surroundings. As a result, the temperature of the surroundings decreases.<br><b>Example:</b> CaCO<sub>3</sub> → CaO + CO<sub>2</sub>"]
+},
+{
+  "questionNo": 3,
+  "section": "short",
+  "marks": 3,
+  "question": ["Explain why photosynthesis is an endothermic process and cellular respiration is an exothermic process. <br>Support your answer with balanced chemical equations for both processes."],
+  "text_area": "",
+  "answer": ["<b>Photosynthesis</b> is an endothermic process because green plants absorb energy from sunlight to convert carbon dioxide and water into glucose and oxygen. Since energy is absorbed from the surroundings, it is classified as an endothermic process.<br>6CO<sub>2</sub> + 6H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub><br><br><b>Cellular respiration</b> is an exothermic process because glucose reacts with oxygen inside our cells to release energy. This energy is used by the body to perform essential activities. Since energy is released into the surroundings, it is classified as an exothermic process.<br>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub> → 6CO<sub>2</sub> + 6H<sub>2</sub>O"]
+},
+{
+  "questionNo": 4,
+  "section": "short",
+  "marks": 3,
+  "question": ["Define oxidation and reduction in terms of the gain and loss of oxygen. <br>Explain each process with a suitable chemical equation as an example."],
+  "text_area": "",
+  "answer": ["<b>Oxidation:</b> Oxidation is the process in which a substance <b>gains oxygen</b>.<br>2Mg + O<sub>2</sub> → 2MgO<br>Magnesium gains oxygen to form magnesium oxide. Therefore, magnesium is oxidised.<br><br><b>Reduction:</b> Reduction is the process in which a substance <b>loses oxygen</b>.<br>CuO + H<sub>2</sub> → Cu + H<sub>2</sub>O<br>Copper oxide loses oxygen to form copper. Therefore, copper oxide is reduced."]
+},
+{
+  "questionNo": 5,
+  "section": "short",
+  "marks": 3,
+  "question": ["Define a redox reaction and explain it using a suitable chemical equation."],
+  "text_area": "",
+  "answer": ["<b>Redox Reaction:</b> A redox reaction is a chemical reaction in which oxidation and reduction occur <b>simultaneously</b>.<br><br><b>Example:</b><br>CuO + H<sub>2</sub> → Cu + H<sub>2</sub>O<br>Oxidation: Hydrogen (H<sub>2</sub>) gains oxygen to form water (H<sub>2</sub>O).<br>Reduction: Copper oxide (CuO) loses oxygen to form copper (Cu)."]
+},
+{
+  "questionNo": 6,
+  "section": "short",
+  "marks": 3,
+  "question": ["Define a reducing agent and explain its role in a redox reaction with a suitable chemical equation as an example."],
+  "text_area": "",
+  "answer": ["<b>Reducing Agent:</b> A reducing agent is a substance that causes another substance to be reduced by removing oxygen from it. The reducing agent itself gets oxidised.<br><br><b>Example:</b><br>CuO + H<sub>2</sub> → Cu + H<sub>2</sub>O<br>In this reaction, hydrogen (H<sub>2</sub>) removes oxygen from copper oxide (CuO), reducing it to copper (Cu).<br>Hydrogen gains oxygen to form water (H<sub>2</sub>O), so it gets oxidised. Therefore, hydrogen acts as the <b>reducing agent</b>."]
+},
+{
+  "questionNo": 7,
+  "section": "short",
+  "marks": 3,
+  "question": ["Identify the reducing agent in each of the following redox reactions.<ol><li>4NH<sub>3</sub> + 5O<sub>2</sub> → 4NO + 6H<sub>2</sub>O</li><li>Fe<sub>2</sub>O<sub>3</sub> + 3CO → 2Fe + 3CO<sub>2</sub></li><li>2H<sub>2</sub>O<sub>2</sub> → 2H<sub>2</sub>O + O<sub>2</sub></li></ol>"],
+  "text_area": "",
+  "answer": ["<ol><li><b>NH<sub>3</sub> (Ammonia):</b> Ammonia gains oxygen to form nitric oxide (NO) and water. Therefore, NH<sub>3</sub> is the reducing agent.</li><li><b>CO (Carbon monoxide):</b> Carbon monoxide gains oxygen to form carbon dioxide (CO<sub>2</sub>). Therefore, CO is the reducing agent.</li><li><b>H<sub>2</sub>O<sub>2</sub> (Hydrogen peroxide):</b> Hydrogen peroxide decomposes into water and oxygen. Some oxygen is released as O<sub>2</sub>, while the remaining oxygen forms water. Therefore, H<sub>2</sub>O<sub>2</sub> acts as both the oxidising and reducing agent.</li></ol>"]
+},
+{
+  "questionNo": 8,
+  "section": "short",
+  "marks": 3,
+  "question": ["Define an oxidising agent and explain its role in a redox reaction with a suitable chemical equation as an example."],
+  "text_area": "",
+  "answer": ["<b>Oxidising Agent:</b> An oxidising agent is a substance that causes another substance to be oxidised by providing oxygen to it. The oxidising agent itself gets reduced.<br><br><b>Example:</b><br>CuO + H<sub>2</sub> → Cu + H<sub>2</sub>O<br>In this reaction, copper oxide (CuO) provides oxygen to hydrogen (H<sub>2</sub>), causing it to form water (H<sub>2</sub>O).<br>Copper oxide loses oxygen and is reduced to copper (Cu). Therefore, CuO acts as the <b>oxidising agent</b>."]
+},
+{
+  "questionNo": 9,
+  "section": "long",
+  "marks": 5,
+  "question": ["Identify the oxidising agent in each of the following redox reactions.<ol><li>2Mg + O<sub>2</sub> → 2MgO</li><li>CuSO<sub>4</sub> + Zn → Cu + ZnSO<sub>4</sub></li><li>V<sub>2</sub>O<sub>5</sub> + 5Ca → 2V + 5CaO</li><li>3Fe + 4H<sub>2</sub>O → Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub></li><li>CuO + H<sub>2</sub> → Cu + H<sub>2</sub>O</li></ol>"],
+  "text_area": "",
+  "answer": ["<ol><li><b>O<sub>2</sub> (Oxygen):</b> Oxygen provides oxygen to magnesium (Mg) to form magnesium oxide (MgO). Therefore, O<sub>2</sub> is the oxidising agent.</li><li><b>CuSO<sub>4</sub> (Copper sulphate):</b> Copper sulphate provides oxygen to zinc, to form zinc sulphate. Therefore, CuSO<sub>4</sub> is the oxidising agent.</li><li><b>V<sub>2</sub>O<sub>5</sub> (Vanadium pentoxide):</b> Vanadium pentoxide provides oxygen to calcium (Ca) to form calcium oxide (CaO). Therefore, V<sub>2</sub>O<sub>5</sub> is the oxidising agent.</li><li><b>H<sub>2</sub>O (Water):</b> Water provides oxygen to iron (Fe) to form iron oxide (Fe<sub>3</sub>O<sub>4</sub>). Therefore, H<sub>2</sub>O is the oxidising agent.</li><li><b>CuO (Copper oxide):</b> Copper oxide provides oxygen to hydrogen (H<sub>2</sub>) to form water (H<sub>2</sub>O). Therefore, CuO is the oxidising agent.</li></ol>"]
+},
+{
+  "questionNo": 10,
+  "section": "long",
+  "marks": 5,
+  "question": ["Consider the following chemical reaction:<br>Fe<sub>2</sub>O<sub>3</sub> + 3CO → 2Fe + 3CO<sub>2</sub><br><br>Answer the following questions:<ol><li>Identify the substance that undergoes oxidation.</li><li>Identify the substance that undergoes reduction.</li><li>Identify the oxidising agent.</li><li>Identify the reducing agent.</li><li>Explain why this reaction is classified as a redox reaction.</li></ol>"],
+  "text_area": "",
+  "answer": ["<ol><li><b>Carbon monoxide (CO)</b>, because it gains oxygen to form carbon dioxide (CO<sub>2</sub>).</li><li><b>Iron oxide (Fe<sub>2</sub>O<sub>3</sub>)</b>, because it loses oxygen to form iron (Fe).</li><li><b>Iron oxide (Fe<sub>2</sub>O<sub>3</sub>)</b>, as it provides oxygen to carbon monoxide.</li><li><b>Carbon monoxide (CO)</b>, as it removes oxygen from iron oxide.</li><li>This reaction is classified as a redox reaction because oxidation and reduction occur simultaneously. Carbon monoxide gains oxygen and is oxidised, while iron oxide loses oxygen and is reduced.</li></ol>"]
+}
+      ]
+    }
+  ]
+}
